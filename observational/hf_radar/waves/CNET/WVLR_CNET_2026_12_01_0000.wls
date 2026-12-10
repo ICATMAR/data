@@ -47,7 +47,7 @@
 %TableType: WAVL WM11
 %TableColumns: 33
 %TableColumnTypes: TIME MWHT MWPD WAVB WNDB PMWH ACNT DIST RCLL LOND LATD WDPT MTHD FLAG WHNM WHSD WWHT WWPD WWFB WWDP WWFL SWHT SWPD SWFB SWDP SWFL SWBD TYRS TMON TDAY THRS TMIN TSEC 
-%TableRows: 1340
+%TableRows: 1345
 %TableStart:
 %%     Time     ----------Wave----------    Wind    WaveNF                                  Placement   Placement                                Height    Height   --Wind----------------------------Wind--  -Swell---------------------------Swell-- -Bimodal-                       
 %%   FromStart   Height  Period   From      From    Height   Spectra   Distance   Range     Longitude    Latitude   Doppler    Wave    Vector    Valid      StdDv    Height  Period   From   Doppler Vector    Height  Period   From   Doppler Vector   Boundary   Time                
@@ -1392,6 +1392,11 @@
         802200    999.00 999.00  1080.0    350.6      0.37        7    4.53044        3      3.0928421  42.7073268      13        2      464           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  06 50 00
         802800    999.00 999.00  1080.0    352.0      0.47        7    4.53044        3      3.0928421  42.7073268      14        2      448           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 00 00
         803400      0.53   6.00    27.0    352.0      0.18        1    4.53044        3      3.0928421  42.7073268      10        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 10 00
+        804000    999.00 999.00  1080.0    349.1      0.65        7    4.53044        3      3.0928421  42.7073268      13        2      464           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 20 00
+        804600    999.00 999.00  1080.0    350.6      0.78        7    4.53044        3      3.0928421  42.7073268      12        2      464           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 30 00
+        805200    999.00 999.00  1080.0    349.1      0.87        7    4.53044        3      3.0928421  42.7073268      11        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 40 00
+        805800    999.00 999.00  1080.0    347.7      0.94        7    4.53044        3      3.0928421  42.7073268       9        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 50 00
+        806400    999.00 999.00  1080.0    344.9      1.00        7    4.53044        3      3.0928421  42.7073268       8        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  08 00 00
 %TableEnd:
 %%
 %Distance: 6.04059 km
@@ -1399,7 +1404,7 @@
 %TableType: WAVL WM11
 %TableColumns: 33
 %TableColumnTypes: TIME MWHT MWPD WAVB WNDB PMWH ACNT DIST RCLL LOND LATD WDPT MTHD FLAG WHNM WHSD WWHT WWPD WWFB WWDP WWFL SWHT SWPD SWFB SWDP SWFL SWBD TYRS TMON TDAY THRS TMIN TSEC 
-%TableRows: 1340
+%TableRows: 1345
 %TableStart: 2
 %%     Time     ----------Wave----------    Wind    WaveNF                                  Placement   Placement                                Height    Height   --Wind----------------------------Wind--  -Swell---------------------------Swell-- -Bimodal-                       
 %%   FromStart   Height  Period   From      From    Height   Spectra   Distance   Range     Longitude    Latitude   Doppler    Wave    Vector    Valid      StdDv    Height  Period   From   Doppler Vector    Height  Period   From   Doppler Vector   Boundary   Time                
@@ -2744,6 +2749,11 @@
         802200      0.81   4.00   112.0    342.0      0.11        2    6.04059        4      3.1111194  42.7090910      17        2        0           2     0.08     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  06 50 00
         802800      0.81   4.00   112.0    342.0      0.11        2    6.04059        4      3.1111194  42.7090910      17        2        0           2     0.08     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 00 00
         803400      0.89   4.00   117.0    352.0      0.12        1    6.04059        4      3.1111194  42.7090910      17        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 10 00
+        804000    999.00 999.00  1080.0    342.0      0.49        7    6.04059        4      3.1111194  42.7090910      16        2      448           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 20 00
+        804600    999.00 999.00  1080.0    342.0      0.58        7    6.04059        4      3.1111194  42.7090910      14        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 30 00
+        805200    999.00 999.00  1080.0    342.0      0.65        7    6.04059        4      3.1111194  42.7090910      13        2      464           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 40 00
+        805800      2.13   8.00    42.0    342.0      0.73        1    6.04059        4      3.1111194  42.7090910      10        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 50 00
+        806400      2.13   8.00    42.0    342.0      0.73        1    6.04059        4      3.1111194  42.7090910      10        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  08 00 00
 %TableEnd: 2
 %%
 %Distance: 7.55073 km
@@ -2751,7 +2761,7 @@
 %TableType: WAVL WM11
 %TableColumns: 33
 %TableColumnTypes: TIME MWHT MWPD WAVB WNDB PMWH ACNT DIST RCLL LOND LATD WDPT MTHD FLAG WHNM WHSD WWHT WWPD WWFB WWDP WWFL SWHT SWPD SWFB SWDP SWFL SWBD TYRS TMON TDAY THRS TMIN TSEC 
-%TableRows: 1340
+%TableRows: 1345
 %TableStart: 3
 %%     Time     ----------Wave----------    Wind    WaveNF                                  Placement   Placement                                Height    Height   --Wind----------------------------Wind--  -Swell---------------------------Swell-- -Bimodal-                       
 %%   FromStart   Height  Period   From      From    Height   Spectra   Distance   Range     Longitude    Latitude   Doppler    Wave    Vector    Valid      StdDv    Height  Period   From   Doppler Vector    Height  Period   From   Doppler Vector   Boundary   Time                
@@ -4096,6 +4106,11 @@
         802200      0.74   4.00   103.7    332.0      0.10        3    7.55073        5      3.1293976  42.7108523      17        2        0           3     0.01     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  06 50 00
         802800      0.74   4.00   109.5    332.0      0.09        2    7.55073        5      3.1293976  42.7108523      17        2        0           2     0.01     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 00 00
         803400      0.74   4.00   112.0    332.0      0.09        1    7.55073        5      3.1293976  42.7108523      17        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 10 00
+        804000    999.00 999.00  1080.0    334.9      0.37        7    7.55073        5      3.1293976  42.7108523      15        2      464           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 20 00
+        804600    999.00 999.00  1080.0    336.3      0.45        7    7.55073        5      3.1293976  42.7108523      13        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 30 00
+        805200    999.00 999.00  1080.0    337.7      0.54        7    7.55073        5      3.1293976  42.7108523      12        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 40 00
+        805800    999.00 999.00  1080.0    336.3      0.58        7    7.55073        5      3.1293976  42.7108523      11        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 50 00
+        806400    999.00 999.00  1080.0    337.7      0.61        7    7.55073        5      3.1293976  42.7108523      10        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  08 00 00
 %TableEnd: 3
 %%
 %Distance: 9.06088 km
@@ -4103,7 +4118,7 @@
 %TableType: WAVL WM11
 %TableColumns: 33
 %TableColumnTypes: TIME MWHT MWPD WAVB WNDB PMWH ACNT DIST RCLL LOND LATD WDPT MTHD FLAG WHNM WHSD WWHT WWPD WWFB WWDP WWFL SWHT SWPD SWFB SWDP SWFL SWBD TYRS TMON TDAY THRS TMIN TSEC 
-%TableRows: 1340
+%TableRows: 1345
 %TableStart: 4
 %%     Time     ----------Wave----------    Wind    WaveNF                                  Placement   Placement                                Height    Height   --Wind----------------------------Wind--  -Swell---------------------------Swell-- -Bimodal-                       
 %%   FromStart   Height  Period   From      From    Height   Spectra   Distance   Range     Longitude    Latitude   Doppler    Wave    Vector    Valid      StdDv    Height  Period   From   Doppler Vector    Height  Period   From   Doppler Vector   Boundary   Time                
@@ -5448,6 +5463,11 @@
         802200      0.92   5.00   107.0    332.0      0.08        2    9.06088        6      3.1476769  42.7126106      19        2        0           2     0.01     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  06 50 00
         802800      0.92   5.00   107.0    332.0      0.08        2    9.06088        6      3.1476769  42.7126106      19        2        0           2     0.01     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 00 00
         803400      0.92   5.00   107.0    332.0      0.08        1    9.06088        6      3.1476769  42.7126106      23        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 10 00
+        804000    999.00 999.00  1080.0    334.9      0.39        7    9.06088        6      3.1476769  42.7126106      14        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 20 00
+        804600    999.00 999.00  1080.0    334.9      0.45        7    9.06088        6      3.1476769  42.7126106      13        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 30 00
+        805200    999.00 999.00  1080.0    334.9      0.48        7    9.06088        6      3.1476769  42.7126106      12        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 40 00
+        805800    999.00 999.00  1080.0    333.4      0.49        7    9.06088        6      3.1476769  42.7126106      11        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 50 00
+        806400    999.00 999.00  1080.0    334.9      0.53        7    9.06088        6      3.1476769  42.7126106       9        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  08 00 00
 %TableEnd: 4
 %%
 %Distance: 10.57103 km
@@ -5455,7 +5475,7 @@
 %TableType: WAVL WM11
 %TableColumns: 33
 %TableColumnTypes: TIME MWHT MWPD WAVB WNDB PMWH ACNT DIST RCLL LOND LATD WDPT MTHD FLAG WHNM WHSD WWHT WWPD WWFB WWDP WWFL SWHT SWPD SWFB SWDP SWFL SWBD TYRS TMON TDAY THRS TMIN TSEC 
-%TableRows: 1340
+%TableRows: 1345
 %TableStart: 5
 %%     Time     ----------Wave----------    Wind    WaveNF                                  Placement   Placement                                Height    Height   --Wind----------------------------Wind--  -Swell---------------------------Swell-- -Bimodal-                       
 %%   FromStart   Height  Period   From      From    Height   Spectra   Distance   Range     Longitude    Latitude   Doppler    Wave    Vector    Valid      StdDv    Height  Period   From   Doppler Vector    Height  Period   From   Doppler Vector   Boundary   Time                
@@ -6800,6 +6820,11 @@
         802200      1.27   5.00    97.0    327.0      0.11        2   10.57103        7      3.1659573  42.7143661      20        2        0           2     0.06     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  06 50 00
         802800      1.33   5.00    92.0    322.0      0.10        1   10.57103        7      3.1659573  42.7143661      23        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 00 00
         803400    999.00 999.00  1080.0    333.4      0.35        7   10.57103        7      3.1659573  42.7143661      16        2      464           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 10 00
+        804000      1.61   3.00    97.0    342.0      0.47        1   10.57103        7      3.1659573  42.7143661      12        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 20 00
+        804600      1.61   3.00    97.0    342.0      0.47        1   10.57103        7      3.1659573  42.7143661      12        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 30 00
+        805200      1.61   3.00    97.0    342.0      0.47        1   10.57103        7      3.1659573  42.7143661      12        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 40 00
+        805800      1.61   3.00    97.0    342.0      0.47        1   10.57103        7      3.1659573  42.7143661      12        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 50 00
+        806400    999.00 999.00  1080.0    333.4      0.52        7   10.57103        7      3.1659573  42.7143661      11        2      464           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  08 00 00
 %TableEnd: 5
 %%
 %Distance: 12.08117 km
@@ -6807,7 +6832,7 @@
 %TableType: WAVL WM11
 %TableColumns: 33
 %TableColumnTypes: TIME MWHT MWPD WAVB WNDB PMWH ACNT DIST RCLL LOND LATD WDPT MTHD FLAG WHNM WHSD WWHT WWPD WWFB WWDP WWFL SWHT SWPD SWFB SWDP SWFL SWBD TYRS TMON TDAY THRS TMIN TSEC 
-%TableRows: 1340
+%TableRows: 1345
 %TableStart: 6
 %%     Time     ----------Wave----------    Wind    WaveNF                                  Placement   Placement                                Height    Height   --Wind----------------------------Wind--  -Swell---------------------------Swell-- -Bimodal-                       
 %%   FromStart   Height  Period   From      From    Height   Spectra   Distance   Range     Longitude    Latitude   Doppler    Wave    Vector    Valid      StdDv    Height  Period   From   Doppler Vector    Height  Period   From   Doppler Vector   Boundary   Time                
@@ -8152,6 +8177,11 @@
         802200      1.44   5.00    97.0    322.0      0.11        2   12.08117        8      3.1842386  42.7161186      24        2        0           2     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  06 50 00
         802800      1.44   5.00    97.0    322.0      0.09        1   12.08117        8      3.1842386  42.7161186      24        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 00 00
         803400      1.44   5.00    97.0    322.0      0.09        1   12.08117        8      3.1842386  42.7161186      24        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 10 00
+        804000    999.00 999.00  1080.0    332.0      0.41        7   12.08117        8      3.1842386  42.7161186      16        2      320           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 20 00
+        804600    999.00 999.00  1080.0    330.6      0.47        7   12.08117        8      3.1842386  42.7161186      14        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 30 00
+        805200    999.00 999.00  1080.0    330.6      0.51        7   12.08117        8      3.1842386  42.7161186      11        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 40 00
+        805800      2.71   6.00    92.0    332.0      0.51        1   12.08117        8      3.1842386  42.7161186      13        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 50 00
+        806400      2.71   6.00    92.0    332.0      0.51        1   12.08117        8      3.1842386  42.7161186      13        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  08 00 00
 %TableEnd: 6
 %%
 %Distance: 13.59132 km
@@ -8159,7 +8189,7 @@
 %TableType: WAVL WM11
 %TableColumns: 33
 %TableColumnTypes: TIME MWHT MWPD WAVB WNDB PMWH ACNT DIST RCLL LOND LATD WDPT MTHD FLAG WHNM WHSD WWHT WWPD WWFB WWDP WWFL SWHT SWPD SWFB SWDP SWFL SWBD TYRS TMON TDAY THRS TMIN TSEC 
-%TableRows: 1340
+%TableRows: 1345
 %TableStart: 7
 %%     Time     ----------Wave----------    Wind    WaveNF                                  Placement   Placement                                Height    Height   --Wind----------------------------Wind--  -Swell---------------------------Swell-- -Bimodal-                       
 %%   FromStart   Height  Period   From      From    Height   Spectra   Distance   Range     Longitude    Latitude   Doppler    Wave    Vector    Valid      StdDv    Height  Period   From   Doppler Vector    Height  Period   From   Doppler Vector   Boundary   Time                
@@ -9504,6 +9534,11 @@
         802200    999.00 999.00  1080.0    332.0      0.26        7   13.59132        9      3.2025210  42.7178682      19        2      320           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  06 50 00
         802800      1.73   5.00    97.0    327.0      0.11        2   13.59132        9      3.2025210  42.7178682      23        2        0           2     0.03     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 00 00
         803400      1.71   5.00   102.0    322.0      0.10        1   13.59132        9      3.2025210  42.7178682      21        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 10 00
+        804000    999.00 999.00  1080.0    332.0      0.45        7   13.59132        9      3.2025210  42.7178682      16        2      448           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 20 00
+        804600    999.00 999.00  1080.0    332.0      0.52        7   13.59132        9      3.2025210  42.7178682      14        2      464           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 30 00
+        805200    999.00 999.00  1080.0    332.0      0.57        7   13.59132        9      3.2025210  42.7178682      12        2      464           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 40 00
+        805800    999.00 999.00  1080.0    332.0      0.59        7   13.59132        9      3.2025210  42.7178682      12        2      464           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 50 00
+        806400    999.00 999.00  1080.0    332.0      0.61        7   13.59132        9      3.2025210  42.7178682      10        2      464           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  08 00 00
 %TableEnd: 7
 %%
 %Distance: 15.10147 km
@@ -9511,7 +9546,7 @@
 %TableType: WAVL WM11
 %TableColumns: 33
 %TableColumnTypes: TIME MWHT MWPD WAVB WNDB PMWH ACNT DIST RCLL LOND LATD WDPT MTHD FLAG WHNM WHSD WWHT WWPD WWFB WWDP WWFL SWHT SWPD SWFB SWDP SWFL SWBD TYRS TMON TDAY THRS TMIN TSEC 
-%TableRows: 1340
+%TableRows: 1345
 %TableStart: 8
 %%     Time     ----------Wave----------    Wind    WaveNF                                  Placement   Placement                                Height    Height   --Wind----------------------------Wind--  -Swell---------------------------Swell-- -Bimodal-                       
 %%   FromStart   Height  Period   From      From    Height   Spectra   Distance   Range     Longitude    Latitude   Doppler    Wave    Vector    Valid      StdDv    Height  Period   From   Doppler Vector    Height  Period   From   Doppler Vector   Boundary   Time                
@@ -10856,6 +10891,11 @@
         802200      2.37   5.50    89.5    317.0      0.14        2   15.10147       10      3.2208044  42.7196149      22        2        0           2     0.05     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  06 50 00
         802800      2.37   5.50    89.5    317.0      0.14        2   15.10147       10      3.2208044  42.7196149      22        2        0           2     0.05     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 00 00
         803400      2.42   6.00    87.0    302.0      0.14        1   15.10147       10      3.2208044  42.7196149      23        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 10 00
+        804000    999.00 999.00  1080.0    336.3      0.44        7   15.10147       10      3.2208044  42.7196149      18        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 20 00
+        804600    999.00 999.00  1080.0    336.3      0.50        7   15.10147       10      3.2208044  42.7196149      16        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 30 00
+        805200      3.29   5.00    92.0    322.0      0.52        1   15.10147       10      3.2208044  42.7196149      16        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 40 00
+        805800      3.29   5.00    92.0    322.0      0.52        1   15.10147       10      3.2208044  42.7196149      16        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 50 00
+        806400      3.29   5.00    92.0    322.0      0.52        1   15.10147       10      3.2208044  42.7196149      16        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  08 00 00
 %TableEnd: 8
 %%
 %Distance: 16.61161 km
@@ -10863,7 +10903,7 @@
 %TableType: WAVL WM11
 %TableColumns: 33
 %TableColumnTypes: TIME MWHT MWPD WAVB WNDB PMWH ACNT DIST RCLL LOND LATD WDPT MTHD FLAG WHNM WHSD WWHT WWPD WWFB WWDP WWFL SWHT SWPD SWFB SWDP SWFL SWBD TYRS TMON TDAY THRS TMIN TSEC 
-%TableRows: 1340
+%TableRows: 1345
 %TableStart: 9
 %%     Time     ----------Wave----------    Wind    WaveNF                                  Placement   Placement                                Height    Height   --Wind----------------------------Wind--  -Swell---------------------------Swell-- -Bimodal-                       
 %%   FromStart   Height  Period   From      From    Height   Spectra   Distance   Range     Longitude    Latitude   Doppler    Wave    Vector    Valid      StdDv    Height  Period   From   Doppler Vector    Height  Period   From   Doppler Vector   Boundary   Time                
@@ -12208,6 +12248,11 @@
         802200      2.42   5.00    69.5    312.0      0.14        2   16.61161       11      3.2390889  42.7213587      23        2        0           2     0.03     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  06 50 00
         802800      2.45   5.00    72.0    322.0      0.14        1   16.61161       11      3.2390889  42.7213587      24        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 00 00
         803400      2.45   5.00    72.0    322.0      0.14        1   16.61161       11      3.2390889  42.7213587      24        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 10 00
+        804000    999.00 999.00  1080.0    336.3      0.45        7   16.61161       11      3.2390889  42.7213587      16        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 20 00
+        804600    999.00 999.00  1080.0    336.3      0.51        7   16.61161       11      3.2390889  42.7213587      14        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 30 00
+        805200      3.44   6.00    77.0    332.0      0.59        1   16.61161       11      3.2390889  42.7213587      11        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 40 00
+        805800      3.54   6.00    84.5    332.0      0.61        2   16.61161       11      3.2390889  42.7213587      12        2        0           2     0.10     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 50 00
+        806400      3.54   6.00    84.5    332.0      0.61        2   16.61161       11      3.2390889  42.7213587      12        2        0           2     0.10     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  08 00 00
 %TableEnd: 9
 %%
 %Distance: 18.12176 km
@@ -12215,7 +12260,7 @@
 %TableType: WAVL WM11
 %TableColumns: 33
 %TableColumnTypes: TIME MWHT MWPD WAVB WNDB PMWH ACNT DIST RCLL LOND LATD WDPT MTHD FLAG WHNM WHSD WWHT WWPD WWFB WWDP WWFL SWHT SWPD SWFB SWDP SWFL SWBD TYRS TMON TDAY THRS TMIN TSEC 
-%TableRows: 1340
+%TableRows: 1345
 %TableStart: 10
 %%     Time     ----------Wave----------    Wind    WaveNF                                  Placement   Placement                                Height    Height   --Wind----------------------------Wind--  -Swell---------------------------Swell-- -Bimodal-                       
 %%   FromStart   Height  Period   From      From    Height   Spectra   Distance   Range     Longitude    Latitude   Doppler    Wave    Vector    Valid      StdDv    Height  Period   From   Doppler Vector    Height  Period   From   Doppler Vector   Boundary   Time                
@@ -13560,6 +13605,11 @@
         802200      2.11   5.00    64.5    322.0      0.14        2   18.12176       12      3.2573743  42.7230995      22        2        0           2     0.02     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  06 50 00
         802800      2.13   5.00    82.0    332.0      0.12        1   18.12176       12      3.2573743  42.7230995      24        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 00 00
         803400    999.00 999.00  1080.0    336.3      0.42        7   18.12176       12      3.2573743  42.7230995      17        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 10 00
+        804000    999.00 999.00  1080.0    336.3      0.49        7   18.12176       12      3.2573743  42.7230995      14        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 20 00
+        804600    999.00 999.00  1080.0    336.3      0.57        7   18.12176       12      3.2573743  42.7230995      13        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 30 00
+        805200    999.00 999.00  1080.0    336.3      0.64        7   18.12176       12      3.2573743  42.7230995      11        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 40 00
+        805800    999.00 999.00  1080.0    334.9      0.70        7   18.12176       12      3.2573743  42.7230995       9        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 50 00
+        806400    999.00 999.00  1080.0    334.9      0.78        7   18.12176       12      3.2573743  42.7230995       9        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  08 00 00
 %TableEnd: 10
 %%
 %Distance: 19.63191 km
@@ -13567,7 +13617,7 @@
 %TableType: WAVL WM11
 %TableColumns: 33
 %TableColumnTypes: TIME MWHT MWPD WAVB WNDB PMWH ACNT DIST RCLL LOND LATD WDPT MTHD FLAG WHNM WHSD WWHT WWPD WWFB WWDP WWFL SWHT SWPD SWFB SWDP SWFL SWBD TYRS TMON TDAY THRS TMIN TSEC 
-%TableRows: 1340
+%TableRows: 1345
 %TableStart: 11
 %%     Time     ----------Wave----------    Wind    WaveNF                                  Placement   Placement                                Height    Height   --Wind----------------------------Wind--  -Swell---------------------------Swell-- -Bimodal-                       
 %%   FromStart   Height  Period   From      From    Height   Spectra   Distance   Range     Longitude    Latitude   Doppler    Wave    Vector    Valid      StdDv    Height  Period   From   Doppler Vector    Height  Period   From   Doppler Vector   Boundary   Time                
@@ -14912,6 +14962,11 @@
         802200      2.49   5.00    47.0    312.0      0.17        1   19.63191       13      3.2756608  42.7248375      20        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  06 50 00
         802800    999.00 999.00  1080.0    336.3      0.34        7   19.63191       13      3.2756608  42.7248375      21        2      320           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 00 00
         803400    999.00 999.00  1080.0    337.7      0.42        7   19.63191       13      3.2756608  42.7248375      19        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 10 00
+        804000    999.00 999.00  1080.0    339.1      0.51        7   19.63191       13      3.2756608  42.7248375      16        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 20 00
+        804600    999.00 999.00  1080.0    340.6      0.60        7   19.63191       13      3.2756608  42.7248375      15        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 30 00
+        805200    999.00 999.00  1080.0    342.0      0.71        7   19.63191       13      3.2756608  42.7248375      12        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 40 00
+        805800    999.00 999.00  1080.0    340.6      0.76        7   19.63191       13      3.2756608  42.7248375      10        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 50 00
+        806400    999.00 999.00  1080.0    339.1      0.81        7   19.63191       13      3.2756608  42.7248375       9        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  08 00 00
 %TableEnd: 11
 %%
 %Distance: 21.14205 km
@@ -14919,7 +14974,7 @@
 %TableType: WAVL WM11
 %TableColumns: 33
 %TableColumnTypes: TIME MWHT MWPD WAVB WNDB PMWH ACNT DIST RCLL LOND LATD WDPT MTHD FLAG WHNM WHSD WWHT WWPD WWFB WWDP WWFL SWHT SWPD SWFB SWDP SWFL SWBD TYRS TMON TDAY THRS TMIN TSEC 
-%TableRows: 1340
+%TableRows: 1345
 %TableStart: 12
 %%     Time     ----------Wave----------    Wind    WaveNF                                  Placement   Placement                                Height    Height   --Wind----------------------------Wind--  -Swell---------------------------Swell-- -Bimodal-                       
 %%   FromStart   Height  Period   From      From    Height   Spectra   Distance   Range     Longitude    Latitude   Doppler    Wave    Vector    Valid      StdDv    Height  Period   From   Doppler Vector    Height  Period   From   Doppler Vector   Boundary   Time                
@@ -16264,6 +16319,11 @@
         802200      2.95   5.50    69.5    322.0      0.17        2   21.14205       14      3.2939483  42.7265725      22        2        0           2     0.03     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  06 50 00
         802800      2.95   5.50    69.5    322.0      0.17        2   21.14205       14      3.2939483  42.7265725      22        2        0           2     0.03     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 00 00
         803400      2.98   6.00    77.0    312.0      0.14        1   21.14205       14      3.2939483  42.7265725      22        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 10 00
+        804000    999.00 999.00  1080.0    340.6      0.63        7   21.14205       14      3.2939483  42.7265725      14        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 20 00
+        804600    999.00 999.00  1080.0    342.0      0.72        7   21.14205       14      3.2939483  42.7265725      14        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 30 00
+        805200    999.00 999.00  1080.0    342.0      0.79        7   21.14205       14      3.2939483  42.7265725      12        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 40 00
+        805800    999.00 999.00  1080.0    342.0      0.86        7   21.14205       14      3.2939483  42.7265725      12        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 50 00
+        806400      4.41   4.00    97.0    342.0      0.98        1   21.14205       14      3.2939483  42.7265725      15        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  08 00 00
 %TableEnd: 12
 %%
 %Distance: 22.65220 km
@@ -16271,7 +16331,7 @@
 %TableType: WAVL WM11
 %TableColumns: 33
 %TableColumnTypes: TIME MWHT MWPD WAVB WNDB PMWH ACNT DIST RCLL LOND LATD WDPT MTHD FLAG WHNM WHSD WWHT WWPD WWFB WWDP WWFL SWHT SWPD SWFB SWDP SWFL SWBD TYRS TMON TDAY THRS TMIN TSEC 
-%TableRows: 1340
+%TableRows: 1345
 %TableStart: 13
 %%     Time     ----------Wave----------    Wind    WaveNF                                  Placement   Placement                                Height    Height   --Wind----------------------------Wind--  -Swell---------------------------Swell-- -Bimodal-                       
 %%   FromStart   Height  Period   From      From    Height   Spectra   Distance   Range     Longitude    Latitude   Doppler    Wave    Vector    Valid      StdDv    Height  Period   From   Doppler Vector    Height  Period   From   Doppler Vector   Boundary   Time                
@@ -17616,10 +17676,15 @@
         802200      3.26   5.00    62.0    312.0      0.20        1   22.65220       15      3.3122369  42.7283046      21        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  06 50 00
         802800    999.00 999.00  1080.0    334.9      0.50        7   22.65220       15      3.3122369  42.7283046      18        2      320           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 00 00
         803400    999.00 999.00  1080.0    337.8      0.58        7   22.65220       15      3.3122369  42.7283046      16        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 10 00
+        804000    999.00 999.00  1080.0    342.0      0.72        7   22.65220       15      3.3122369  42.7283046      14        2      336           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 20 00
+        804600      4.38   4.00   102.0    342.0      0.58        1   22.65220       15      3.3122369  42.7283046      13        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 30 00
+        805200      4.38   4.00   102.0    342.0      0.58        1   22.65220       15      3.3122369  42.7283046      13        2        0           1     0.00     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 10  07 40 00
+        805800    999.00 999.00  1080.0    342.0      0.99        7   22.65220       15      3.3122369  42.7283046      11        2      464           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  07 50 00
+        806400    999.00 999.00  1080.0    340.6      1.01        7   22.65220       15      3.3122369  42.7283046       9        2      464           0     0.00       0.00   0.00     0.0       0       0       0.00   0.00     0.0       0       0       0.00   2026 12 10  08 00 00
 %TableEnd: 13
 %%
 %%
-%ProcessedTimeStamp: 2026 12 10  07 50 48
+%ProcessedTimeStamp: 2026 12 10  08 39 50
 %ProcessingTool: "SpectraToWavesModel" 11.10.0
 %ProcessingTool: "WaveModelForFive" 11.8.1
 %ProcessingTool: "WaveModelFilter" 6.1.2
