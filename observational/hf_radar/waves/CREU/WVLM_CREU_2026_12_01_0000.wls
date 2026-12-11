@@ -44,7 +44,7 @@
 %TableType: WAVL WVM9
 %TableColumns: 22
 %TableColumnTypes: TIME MWHT MWPD WAVB WNDB PMWH ACNT DIST RCLL LOND LATD WDPT MTHD FLAG WHNM WHSD TYRS TMON TDAY THRS TMIN TSEC 
-%TableRows: 1506
+%TableRows: 1512
 %TableStart:
 %%     Time     ----------Wave----------    Wind    WaveNF                                  Placement   Placement                                Height    Height                        
 %%   FromStart   Height  Period   From      From    Height   Spectra   Distance   Range     Longitude    Latitude   Doppler    Wave    Vector    Valid      StdDv    Time                
@@ -1554,11 +1554,17 @@
         902400      0.92   6.00   357.4    327.4      0.15       98        nan        3      0.0000000   0.0000000      20        2        0           7     0.08    2026 12 11  10 40 00
         903000      0.97   6.00   357.9    327.3      0.14       98        nan        3      0.0000000   0.0000000      20        2        0           8     0.07    2026 12 11  10 50 00
         903600      0.93   6.00   356.0    326.0      0.13       98        nan        3      0.0000000   0.0000000      19        2        0           9     0.12    2026 12 11  11 00 00
-        904200      0.92   6.00   356.7    326.0      0.13       98        nan        3            nan         nan      19        2        0           7     0.12    2026 12 11  11 10 00
+        904200      0.92   6.00   356.7    326.0      0.13       98        nan        3      0.0000000   0.0000000      19        2        0           7     0.12    2026 12 11  11 10 00
+        904800      0.93   6.00   355.2    327.7      0.13       98        nan        3      0.0000000   0.0000000      20        2        0           6     0.14    2026 12 11  11 20 00
+        905400      0.92   6.00   354.6    327.4      0.13       98        nan        3      0.0000000   0.0000000      20        2        0           7     0.13    2026 12 11  11 30 00
+        906000      0.89   6.00   353.8    326.0      0.13       98        nan        3      0.0000000   0.0000000      21        2        0           7     0.13    2026 12 11  11 40 00
+        906600      0.87   6.00   353.5    324.3      0.12       98        nan        3      0.0000000   0.0000000      21        2        0           6     0.13    2026 12 11  11 50 00
+        907200      0.86   6.00   351.0    324.3      0.13       98        nan        3      0.0000000   0.0000000      22        2        0           6     0.11    2026 12 11  12 00 00
+        907800      0.87   6.00   352.7    326.0      0.14       98        nan        2            nan         nan      22        2        0           3     0.06    2026 12 11  12 10 00
 %TableEnd:
 %%
 %%
-%ProcessedTimeStamp: 2026 12 11  11 48 56
+%ProcessedTimeStamp: 2026 12 11  12 48 49
 %ProcessingTool: "WaveModelFilter" 4.0.4
 %ProcessingTool: "SpectraToWavesModel" 11.10.0
 %ProcessingTool: "WaveModelForFive" 11.8.0
