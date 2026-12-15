@@ -1,7 +1,7 @@
 %CTF: 1.00
 %FileType: LLUV tots "CurrentMap"
 %LLUVSpec: merge_radials 0.7 2026 08 31
-%UUID: b2961152-04a6-4b6b-b442-f2bd7e4d6a8b
+%UUID: 3418e466-4b91-4059-b08f-946a100dcc57
 %Manufacturer: CODAR Ocean Sensors. SeaSonde
 %Site: CATS 
 %TimeStamp: 2026 12 14  22 00 00
@@ -4673,7 +4673,7 @@
 %TableType: MRGS src3
 %TableColumns: 15
 %TableColumnTypes: SNDX SITE OLAT OLON COVH RNGS PATK REFB NUMV MAXN MAXS MAXE MAXW PATH UUID
-%TableRows: 10
+%TableRows: 11
 %TableStart: 2
 %%  Site    Site         Origin       Origin      Coverage    RangeStep  Pattern  Reference   Vectors       Maximum      Maximum       Maximum       Maximum                                               Source                                                             UUID 
 %%  Index               Latitude     Longitude    (minutes)     (km)       Kind    Bearing                   North        South         East          West                                                  Path
@@ -4684,6 +4684,7 @@
 %      6   "PBCN"     41.3475833    2.1740500       75.000    1.664243    "Meas"     175.0      1000      41.8436550   40.7104549     3.1654857     1.3427637             "/home/icatmar/data/radars/PBCN/L2/L2B//2026/12/RDLm_PBCN_2026_12_14_2200_l2b.ruv"  "8E6EE943-F506-4131-8EAF-568FFD5B9C8F"
 %      7   "GNST"     41.2560667    1.9221833       75.000    1.664243    "Meas"     206.0      1629      41.3083979   40.3590433     3.1250344     0.9727578             "/home/icatmar/data/radars/GNST/L2/L2B//2026/12/RDLm_GNST_2026_12_14_2200_l2b.ruv"  "3E2A48BE-2941-4BB1-9D4D-9C100EC84FD8"
 %      4   "TOSS"     41.7157000    2.9339000       75.000    1.664243    "Meas"     201.0      1830      42.3163083   40.7682790     4.1019237     1.8326820             "/home/icatmar/data/radars/TOSS/L2/L2B//2026/12/RDLm_TOSS_2026_12_14_2200_l2b.ruv"  "8CE20E18-747F-48E7-9898-6BC750A48668"
+%      8   "SCAL"     41.1864167    1.6059333       75.000    1.664243    "Meas"     215.0      1196      41.3689625   40.3971722     2.9378133     0.3589204             "/home/icatmar/data/radars/SCAL/L2/L2B//2026/12/RDLm_SCAL_2026_12_14_2200_l2b.ruv"  "7E829F3F-83B9-4947-8042-E3F6CCDB9425"
 %      1   "CNET"     42.7020167    3.0380167       75.000    1.510147    "Meas"     132.0      1140      43.3794163   42.1360420     4.1991138     3.0475534             "/home/icatmar/data/radars/CNET/L2/L2B//2026/12/RDLm_CNET_2026_12_14_2200_l2b.ruv"  "EE7ABC91-8994-4C40-B9E2-8CFE25CE07DE"
 %      11   "VINA"     40.4611500    0.4782833       75.000    1.664243    "Meas"     164.0       686      40.7366884   39.9115758     1.4004673     0.3379665             "/home/icatmar/data/radars/VINA/L2/L2B//2026/12/RDLm_VINA_2026_12_14_2200_l2b.ruv"  "6FDD3A0C-B4C0-4A1D-9D10-70890C78E70B"
 %      10   "ALFA"     40.6708833    0.8269500       75.000    1.664243    "Meas"     167.0      1465      40.8794601   39.8197847     1.9881803     0.1997185             "/home/icatmar/data/radars/ALFA/L2/L2B//2026/12/RDLm_ALFA_2026_12_14_2200_l2b.ruv"  "B82CB813-6D6F-4412-B0B7-75B37458DF0E"
@@ -4691,6 +4692,6 @@
 %TableEnd: 2
 %%
 %%
-%ProcessedTimeStamp: 2026 12 15  00 25 13
+%ProcessedTimeStamp: 2026 12 15  01 44 08
 %ProcessingTool: merge_radials 0.7
 %End:
