@@ -1,7 +1,7 @@
 %CTF: 1.00
 %FileType: LLUV tots "CurrentMap"
 %LLUVSpec: merge_radials 0.7 2026 08 31
-%UUID: a1ceafab-943d-4030-a9fa-e67aed157ca5
+%UUID: cab0c8e7-65e6-4dc2-a802-e2f2a5f400cb
 %Manufacturer: CODAR Ocean Sensors. SeaSonde
 %Site: CATS 
 %TimeStamp: 2026 12 19  04 00 00
@@ -4291,6 +4291,6 @@
 %TableEnd: 2
 %%
 %%
-%ProcessedTimeStamp: 2026 12 19  06 11 03
+%ProcessedTimeStamp: 2026 12 19  06 27 16
 %ProcessingTool: merge_radials 0.7
 %End:
