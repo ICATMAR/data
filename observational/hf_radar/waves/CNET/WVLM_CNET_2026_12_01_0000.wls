@@ -45,7 +45,7 @@
 %TableType: WAVL WM11
 %TableColumns: 33
 %TableColumnTypes: TIME MWHT MWPD WAVB WNDB PMWH ACNT DIST RCLL LOND LATD WDPT MTHD FLAG WHNM WHSD WWHT WWPD WWFB WWDP WWFL SWHT SWPD SWFB SWDP SWFL SWBD TYRS TMON TDAY THRS TMIN TSEC 
-%TableRows: 2611
+%TableRows: 2612
 %TableStart:
 %%     Time     ----------Wave----------    Wind    WaveNF                                  Placement   Placement                                Height    Height   --Wind----------------------------Wind--  -Swell---------------------------Swell-- -Bimodal-                       
 %%   FromStart   Height  Period   From      From    Height   Spectra   Distance   Range     Longitude    Latitude   Doppler    Wave    Vector    Valid      StdDv    Height  Period   From   Doppler Vector    Height  Period   From   Doppler Vector   Boundary   Time                
@@ -2661,10 +2661,11 @@
        1564800      0.60   6.00   151.2    133.7      0.09       30        nan       15      3.2025210  42.7178682      19        2        0          30     0.06     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 19  02 40 00
        1565400      0.59   6.00   152.4    129.9      0.08       37        nan       15      3.2025210  42.7178682      19        2        0          37     0.07     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 19  02 50 00
        1566000      0.59   6.00   151.9    131.2      0.08       45        nan       15      3.2025210  42.7178682      20        2        0          45     0.07     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 19  03 00 00
+       1566600      0.59   6.00   153.0    130.5      0.09       43        nan       15      3.2025210  42.7178682      20        2        0          43     0.07     999.00 999.00     0.0       0       0     999.00 999.00     0.0       0       0       0.00   2026 12 19  03 10 00
 %TableEnd:
 %%
 %%
-%ProcessedTimeStamp: 2026 12 19  03 39 14
+%ProcessedTimeStamp: 2026 12 19  03 51 49
 %ProcessingTool: "SpectraToWavesModel" 11.10.0
 %ProcessingTool: "WaveModelForFive" 11.8.1
 %ProcessingTool: "WaveModelFilter" 6.1.2
