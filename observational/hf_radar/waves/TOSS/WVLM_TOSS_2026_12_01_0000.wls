@@ -43,7 +43,7 @@
 %TableType: WAVL WVMT
 %TableColumns: 22
 %TableColumnTypes: TIME MWHT MWPD WAVB WNDB PMWH ACNT DIST RCLL LOND LATD WDPT MTHD FLAG WHNM WHSD TYRS TMON TDAY THRS TMIN TSEC 
-%TableRows: 4231
+%TableRows: 4232
 %TableStart:
 %%     Time     ----------Wave----------    Wind    WaveNF                                  Placement   Placement                                Height    Height                        
 %%   FromStart   Height  Period   From      From    Height   Spectra   Distance   Range     Longitude    Latitude   Doppler    Wave    Vector    Valid      StdDv    Time                
@@ -4279,10 +4279,11 @@
        2540400    999.00 999.00     0.0    209.6      0.41       98        nan        2      2.8362415  41.8199883       2        2       16           0     0.00    2026 12 30  09 40 00
        2541000    999.00 999.00     0.0    210.7      0.42       98        nan        2      2.8362415  41.8199883       2        2       16           0     0.00    2026 12 30  09 50 00
        2541600      0.42   4.00   226.0    211.0      0.22        1        nan        4      2.8362415  41.8199883      10        2        0           1     0.00    2026 12 30  10 00 00
+       2542200      0.45   4.00   226.0    211.0      0.23        2        nan        4      2.8362415  41.8199883      10        2        0           2     0.03    2026 12 30  10 10 00
 %TableEnd:
 %%
 %%
-%ProcessedTimeStamp: 2026 12 30  10 39 47
+%ProcessedTimeStamp: 2026 12 30  10 47 53
 %ProcessingTool: "SpectraToWavesModel" 11.10.0
 %ProcessingTool: "WaveModelForFive" 11.8.1
 %ProcessingTool: "WaveModelFilter" 5.1.9
