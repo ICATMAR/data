@@ -43,7 +43,7 @@
 %TableType: WAVL WVM9
 %TableColumns: 22
 %TableColumnTypes: TIME MWHT MWPD WAVB WNDB PMWH ACNT DIST RCLL LOND LATD WDPT MTHD FLAG WHNM WHSD TYRS TMON TDAY THRS TMIN TSEC 
-%TableRows: 6
+%TableRows: 8
 %TableStart:
 %%     Time     ----------Wave----------    Wind    WaveNF                                  Placement   Placement                                Height    Height                        
 %%   FromStart   Height  Period   From      From    Height   Spectra   Distance   Range     Longitude    Latitude   Doppler    Wave    Vector    Valid      StdDv    Time                
@@ -53,11 +53,13 @@
           1200      1.37   8.00   112.0     17.0      0.33      168        nan       13      0.0000000   0.0000000      14        2        0           1     0.00    2027 01 01  00 20 00
           1800      1.48   8.00   154.7     14.5      0.31      168        nan       14      0.0000000   0.0000000      17        2        0           4     0.06    2027 01 01  00 30 00
           2400      1.52   7.73   152.1      5.2      0.29      168        nan       15      0.0000000   0.0000000      19        2        0          11     0.07    2027 01 01  00 40 00
-          3000      1.55   7.67   146.3      1.3      0.30      168        nan       15            nan         nan      18        2        0          12     0.09    2027 01 01  00 50 00
+          3000      1.55   7.67   146.3      1.3      0.30      168        nan       15      0.0000000   0.0000000      18        2        0          12     0.09    2027 01 01  00 50 00
+          3600      1.55   7.54   150.9      3.3      0.30      168        nan       15      0.0000000   0.0000000      19        2        0          13     0.10    2027 01 01  01 00 00
+          4200      1.55   7.53   158.0      3.7      0.29      168        nan       15            nan         nan      19        2        0          17     0.10    2027 01 01  01 10 00
 %TableEnd:
 %%
 %%
-%ProcessedTimeStamp: 2027 01 01  01 31 56
+%ProcessedTimeStamp: 2027 01 01  01 49 03
 %ProcessingTool: "WaveModelFilter" 4.0.4
 %ProcessingTool: "SpectraToWavesModel" 11.10.0
 %ProcessingTool: "WaveModelForFive" 11.8.0
